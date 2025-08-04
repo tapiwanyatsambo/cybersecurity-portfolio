@@ -1,0 +1,40 @@
+# TheHive Security Ticketing Lab
+
+**Platform**: Cybrary  
+**Lab Title**: Ticketing and Incident Management in TheHive  
+**Date**: August 4, 2025
+
+## 🎯 Objective
+Practice using TheHive to manage security alerts, triage incidents, and promote alerts to cases.
+
+## 🛠️ Tools Used
+- TheHive
+- Cybrary Virtual Lab Environment
+
+## 🚨 Lab Scenario Summary
+Explore A Ticket to understand it's primary components:
+
+-Identifying the name of an impacted system in Ticket 1
+-Identifying the username of the impacted user
+-Identifying the initial status of the ticket
+-Applying filters to see how many tickets exsist in the ticket queue
+
+https://app.cybrary.it/immersive/20692675/item/70446/activity/70443
+
+## Creating my first ticket in TheHive
+-Navigating TheHive to create my 1st ticket
+-Adding a description
+-Updating my new ticket
+
+https://app.cybrary.it/immersive/20692675/item/70446/activity/70443
+
+## Annotate and Re-assign a ticket to Marcus-Analyst
+-adding annotations to the ticket to re-assign ticket to Marcus-Analyst (under comments once I opened ticket)
+
+## Filtering ticket view
+-apply filters to show only tickets assigned to Marcus-Analyst
+
+## Close Ticket
+
+
+
